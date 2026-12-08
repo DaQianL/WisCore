@@ -57,7 +57,7 @@
 - 默认 `deepseek-flash` + 检索摘要，只把相关的几条记忆喂进去
 - 周记不重读一周几百条原始事件，只读 7 篇日记
 - 幻想推演的触发概率封顶 0.60，不会每条消息都多花一次调用
-- 接上 [模盒](https://github.com/DaQianL/Mohe) 走本地显卡，模型费归零
+- 接上 [模盒](https://github.com/DaQianL/ModelBox) 走本地显卡，模型费归零
 
 ## 五、单机
 
@@ -73,7 +73,7 @@
 | 安装包 | [WisCore-1.1.0.exe](https://github.com/DaQianL/WisCore/releases/latest) |
 | 系统 | Windows 10 / 11 64 位 |
 | 需要 | 自备 DeepSeek API Key（在「设置」里填） |
-| 可选 | [模盒](https://github.com/DaQianL/Mohe)：本地模型盒子 |
+| 可选 | [模盒](https://github.com/DaQianL/ModelBox)：本地模型盒子 |
 
 ## 安装
 
@@ -111,7 +111,7 @@
 
 **语音与图片**：「10 设置 → 语音与图片」填 MiniMax Key；语音识别走本地模盒或线上 DeepSeek 听写。
 
-**省模型费**：装并启动 [模盒](https://github.com/DaQianL/Mohe)，在「09 外接 → 本地对话模型」填地址、挑模型，用「测试连接」确认。
+**省模型费**：装并启动 [模盒](https://github.com/DaQianL/ModelBox)，在「09 外接 → 本地对话模型」填地址、挑模型，用「测试连接」确认。
 
 ## 边界
 
